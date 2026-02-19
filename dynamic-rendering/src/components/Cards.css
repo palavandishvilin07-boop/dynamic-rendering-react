@@ -1,0 +1,32 @@
+.cards-container {
+    padding-top: 200px;
+    margin: 0 200px;
+    font-family: sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    & .card {
+        border-radius: 15px;
+        background-color: #e0e7ff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        transition: 0.3s;
+        width: 250px;
+        padding: 20px;
+        cursor: pointer;
+        &:hover {
+            transform: scale(1.05);
+        }
+        & h2 {
+            color: #3730a3;
+        }
+        & p {
+            color: #1f2937;
+        }
+        & span {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #4f46e5;
+        }
+    }
+}
